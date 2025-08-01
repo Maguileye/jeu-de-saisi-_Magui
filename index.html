@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu de Saisie Rapide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Jeu de Saisie Rapide</h1>
+        <div class="stats">
+            <div><strong>Score</strong><span id="score">0</span></div>
+            <div><strong>Temps</strong><span id="time">60</span></div>
+            <div><strong>MPM</strong><span id="mpm">0</span></div>
+            <div><strong>Précision</strong><span id="precision">100%</span></div>
+        </div>
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+        <div id="word-display" class="word-box">Cliquez sur "Commencer" pour jouer !</div>
+        <input type="text" id="word-input" placeholder="Tapez le mot ici..." disabled />
+        <div class="buttons">
+            <button id="start-btn">Commencer</button>
+            <button id="reset-btn">Recommencer</button>
+        </div>
+        <div id="end-message" class="end-message"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
